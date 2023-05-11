@@ -1,0 +1,53 @@
+**Note**: API is only available in CobbleGen v4.0 or newer
+
+Fluid Interaction API (introduced in v4.0) allows mod makers to define their own custom generators.
+
+To use CobbleGen's Fluid Interaction API, you need to add it to your mod's project:
+
+```gradle
+repositories {
+    // ...
+    maven {
+        url = "https://api.modrinth.com/maven"
+    }
+}
+
+dependencies {
+    modApi "maven.modrinth:cobblegen:4.0+5-ALPHA"
+}
+```
+
+After you sync gradle, you can now create a plugin class that implements `CobbleGenPlugin`, for example:
+
+```java
+public class CreateFluidInteraction implements CobbleGenPlugin
+{
+    public void registerInteraction() {
+        if (!FabricLoader.getInstance().isModLoaded("create")) return;
+        FLUID_INTERACTION.addGenerator(
+                Fluids.LAVA,
+                new CobbleGenerator(List.of(new WeightedBlock("create:limestone", 1.0)),
+                                    AllFluids.HONEY.get(),
+                                    false
+                )
+        );
+        FLUID_INTERACTION.addGenerator(
+                Fluids.LAVA,
+                new CobbleGenerator(List.of(new WeightedBlock("create:scoria", 1.0)),
+                                    AllFluids.CHOCOLATE.get(),
+                                    false
+                )
+        );
+    }
+}
+```
+
+Then add the plugin class location to a `cobblegen_plugin` entrypoint in `fabric.mod.json`:
+
+```json
+  "entrypoints": {
+    "cobblegen_plugin": [
+      "io.github.null2264.cobblegen.integration.create.CreateFluidInteraction"
+    ]
+  },
+```
