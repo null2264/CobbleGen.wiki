@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    modApi "maven.modrinth:cobblegen:4.0+5-ALPHA"
+    modApi "maven.modrinth:cobblegen:4.0.1+6-ALPHA"
 }
 ```
 
