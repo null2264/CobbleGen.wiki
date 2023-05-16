@@ -1,4 +1,4 @@
-**Warning**: API is still in Alpha stage, expect some breaking changes
+**Warning**: API is still in Alpha stage, expect some breaking changes.
 
 Fluid Interaction API (introduced in v4.0) allows mod makers to define their own custom generators.
 
@@ -12,9 +12,8 @@ repositories {
     }
 }
 
-// Please wait until 4.1 released, it'll have much more stable API (no breaking changes)
 dependencies {
-    modApi "maven.modrinth:cobblegen:4.1"
+    modApi "maven.modrinth:cobblegen:4.0.1+12-BETA"
 }
 ```
 
