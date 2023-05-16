@@ -13,8 +13,9 @@ repositories {
     }
 }
 
+// Please wait until 4.1 released, it'll have much more stable API (no breaking changes)
 dependencies {
-    modApi "maven.modrinth:cobblegen:4.0.1+6-ALPHA"
+    modApi "maven.modrinth:cobblegen:4.1"
 }
 ```
 
