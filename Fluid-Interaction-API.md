@@ -1,4 +1,3 @@
-**Note**: API is only available in CobbleGen v4.0 or newer
 **Warning**: API is still in Alpha stage, expect some breaking changes
 
 Fluid Interaction API (introduced in v4.0) allows mod makers to define their own custom generators.
