@@ -29,9 +29,22 @@ Example:
 
 ```json5
 "cobbleGen": [
+  // Generation Blocks
 ]
 "stoneGen": [
+  // Generation Blocks
 ]
 "basaltGen": [
+  // Generation Blocks
 ]
+```
+
+## Generation Block
+
+Example:
+
+```json5
+{
+  "id": "minecraft:bedrock"
+}
 ```
