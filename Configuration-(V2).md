@@ -1,1 +1,1 @@
-Work in Progress, formatting is still subject to change. (GH-53)
+Work in Progress, formatting is still subject to change. ([GH-53](https://github.com/null2264/CobbleGen/issues/53))
