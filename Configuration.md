@@ -49,7 +49,7 @@ Example:
 }
 ```
 
-## Examples
+# Examples
 - Deepslate on Y level 0
 
 ```json5
