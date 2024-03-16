@@ -48,3 +48,35 @@ Example:
   "id": "minecraft:bedrock"
 }
 ```
+
+## Examples
+- Deepslate on Y level 0
+
+```json5
+{
+  "cobbleGen": [
+    {
+      "id": "minecraft:cobblestone"
+      "weight": 1.0
+      "maxY": 1
+    }
+    {
+      "id": "minecraft:cobbled_deepslate"
+      "weight": 1.0
+      "minY": 0
+    }
+  ]
+  "stoneGen": [
+    {
+      "id": "minecraft:stone"
+      "weight": 1.0
+      "maxY": 1
+    }
+    {
+      "id": "minecraft:deepslate"
+      "weight": 1.0
+      "minY": 0
+    }
+  ]
+}
+```
