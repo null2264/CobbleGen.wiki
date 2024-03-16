@@ -1,4 +1,4 @@
-# For modpack makers / regular player
+# For modpack makers / players
 - [Configuration](https://github.com/null2264/CobbleGen/wiki/Configuration-(V1))
 
 # For mod developers
