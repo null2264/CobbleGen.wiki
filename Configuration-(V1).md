@@ -29,17 +29,17 @@ Example:
 
 ```json5
 "cobbleGen": [
-  // Generation Blocks
+  // Result Blocks
 ]
 "stoneGen": [
-  // Generation Blocks
+  // Result Blocks
 ]
 "basaltGen": [
-  // Generation Blocks
+  // Result Blocks
 ]
 ```
 
-## Generation Block
+## Result Block
 
 Example:
 
