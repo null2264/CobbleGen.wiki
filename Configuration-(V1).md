@@ -49,6 +49,78 @@ Example:
 }
 ```
 
+# Troubleshoot
+
+## Identical `key`
+
+Say you want to have a cobble generator configuration:
+
+```json5
+{
+  "cobbleGen": [
+    {
+      "id": "minecraft:cobblestone"
+      "weight": 1.0
+      "maxY": 1
+    }
+    {
+      "id": "minecraft:cobbled_deepslate"
+      "weight": 1.0
+      "minY": 0
+    }
+  ]
+}
+```
+
+And you want to add another result block, you don't need to add another `"cobbleGen": [ ... ]`, just append the result block on your previous definition:
+
+```json5
+// This is INCORRECT
+{
+  "cobbleGen": [
+    {
+      "id": "minecraft:cobblestone"
+      "weight": 1.0
+      "maxY": 1
+    }
+    {
+      "id": "minecraft:cobbled_deepslate"
+      "weight": 1.0
+      "minY": 0
+    }
+  ]
+  "cobbleGen": [
+    {
+      "id": "minecraft:iron_block"
+      "weight": 1.0
+      "minY": 0
+    }
+  ]
+}
+// This is CORRECT
+{
+  "cobbleGen": [
+    {
+      "id": "minecraft:cobblestone"
+      "weight": 1.0
+      "maxY": 1
+    }
+    {
+      "id": "minecraft:cobbled_deepslate"
+      "weight": 1.0
+      "minY": 0
+    }
+    {
+      "id": "minecraft:iron_block"
+      "weight": 1.0
+      "minY": 0
+    }
+  ]
+}
+```
+
+Because if you add another `"cobbleGen": [ ... ]` definition, it'd just get ignored by the mod.
+
 # Examples
 - Deepslate on Y level 0
 
