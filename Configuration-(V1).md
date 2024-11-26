@@ -5,6 +5,19 @@ CobbleGen provides 3 layers of generator configuration:
 
 To configure the generators, all you have to do is edit the config file which located in `config/cobblegen.json5` in your minecraft instance's folder.
 
+> [!NOTE]
+> CobbleGen uses Jankson under the hood to support JSON5 format, it means that the format is much more forgiving compared to traditional JSON. For example:
+>
+> ```json5
+> {
+>   noQuote: "and trailing comma",
+>   stillNoQuote: "or no comma before element"
+>   newElement: "new element",
+> }
+> ```
+>
+> This json text is usually invalid, but with Jankson it will still works.
+
 # Blocks
 The config file is consists of config "blocks"
 
